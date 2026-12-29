@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+TP SetUp/workspace/
+termux/out/
+
