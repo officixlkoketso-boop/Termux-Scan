@@ -1,4 +1,8 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -eu
-ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+SCRIPT_PATH="$0"
+if [ -L "$SCRIPT_PATH" ]; then
+  SCRIPT_PATH="$(readlink -f "$SCRIPT_PATH")"
+fi
+ROOT="$(CDPATH= cd -- "$(dirname -- "$SCRIPT_PATH")/.." && pwd)"
 exec bash "$ROOT/termux/run-tpscan.sh" "$@"
