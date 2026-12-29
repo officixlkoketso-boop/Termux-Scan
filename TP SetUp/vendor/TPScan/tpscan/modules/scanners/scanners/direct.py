@@ -4,7 +4,7 @@ import time
 import requests
 import urllib3
 from .base import BaseScanner
-from bugscanx.utils.config import EXCLUDE_LOCATIONS
+from tpscan.utils.config import EXCLUDE_LOCATIONS
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 

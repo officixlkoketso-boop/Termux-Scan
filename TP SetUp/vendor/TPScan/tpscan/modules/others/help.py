@@ -28,9 +28,9 @@ def show_detailed_help():
 
 def show_overview():
     overview_text = """
-# 🎯 BugScanX - All-in-One SNI Bug Host Discovery Tool
+# 🎯 TPScan - All-in-One SNI Bug Host Discovery Tool
 
-**BugScanX** is a comprehensive bug host discovery tool designed for finding working SNI/HTTP hosts suitable for tunneling applications. It helps security researchers, penetration testers, and network administrators discover bug hosts that can be used for various tunneling and VPN configurations.
+**TPScan** is a comprehensive bug host discovery tool designed for finding working SNI/HTTP hosts suitable for tunneling applications. It helps security researchers, penetration testers, and network administrators discover bug hosts that can be used for various tunneling and VPN configurations.
 
 ## ✨ Key Features
 - Advanced multi-mode host scanning
@@ -52,7 +52,7 @@ def show_host_scanner_help():
     scanner_text = """
 # 🔍 HOST SCANNER - Advanced Bug Host Discovery
 
-The Host Scanner is BugScanX's most powerful feature for discovering working bug hosts.
+The Host Scanner is TPScan's most powerful feature for discovering working bug hosts.
 
 ## Scanning Modes
 
@@ -448,8 +448,8 @@ def show_usage_examples():
 
 ### Step 1: Initial Discovery
 ```bash
-# Launch BugScanX
-bugscanx
+# Launch TPScan
+tpscan
 
 # Select [2] SUBFINDER
 # Input: target.com
@@ -671,11 +671,11 @@ def main():
     console.print(
         Panel(
             Text(
-                "Thank you for choosing BugScanX! 🚀\n\n"
+                "Thank you for choosing TPScan! 🚀\n\n"
                 "📱 Stay updated with our latest releases and features:\n"
-                "🔗 Telegram: https://t.me/BugScanX\n"
-                "⭐ GitHub: https://github.com/Ayanrajpoot10/bugscanx\n"
-                "📦 PyPI: https://pypi.org/project/bugscan-x/\n\n"
+                "🔗 Telegram: https://t.me/TPScan\n"
+                "⭐ GitHub: https://github.com/Ayanrajpoot10/tpscan\n"
+                "📦 TP SCAN package updates are managed from the project repository.\n\n"
                 "💡 Questions? Issues? Contributions welcome!\n"
                 "🎯 Happy Bug Hunting!"
             ),

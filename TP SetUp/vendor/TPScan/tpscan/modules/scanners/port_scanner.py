@@ -7,7 +7,7 @@ from rich.progress import (
     TextColumn,
     TimeRemainingColumn,
 )
-from bugscanx.utils.prompts import get_input
+from tpscan.utils.prompts import get_input
 
 console = Console()
 

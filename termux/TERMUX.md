@@ -7,7 +7,8 @@ From the cloned `Termux-Scan` project root in Termux:
 
 ```sh
 pkg update
-pkg install python
+pkg install git python
+termux-setup-storage
 bash termux/run-tpscan.sh
 ```
 
@@ -20,7 +21,7 @@ bash termux/run-tpscan.sh
 Put authorized host-list files in:
 
 ```text
-TP SetUp/workspace/All Files/
+$HOME/storage/shared/TP Scanner Files/All Files/
 ```
 
 This repository is the TP SCAN host-testing interface. It does not bundle

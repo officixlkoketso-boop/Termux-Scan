@@ -5,7 +5,7 @@ from threading import Lock
 
 import requests
 
-from bugscanx.utils.http import HEADERS, USER_AGENTS
+from tpscan.utils.http import HEADERS, USER_AGENTS
 
 
 class RateLimiter:

@@ -8,8 +8,8 @@ from rich import print
 from rich.panel import Panel
 from rich.padding import Padding
 from rich.progress import Progress, TimeElapsedColumn
-from bugscanx.utils.prompts import get_input, get_confirm, clear_screen
-from bugscanx import ascii
+from tpscan.utils.prompts import get_input, get_confirm, clear_screen
+from tpscan import ascii
 
 
 def read_lines(file_path):

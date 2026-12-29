@@ -4,9 +4,9 @@ from datetime import datetime
 from pathlib import Path
 import socket
 import requests
-from bugscanx.utils.prompts import get_input
-from bugscanx.modules.others.host_info import HostScanner
-from bugscanx.modules.others.workspace import CDN_LOOKUP_DIR, ensure_workspace, read_hosts
+from tpscan.utils.prompts import get_input
+from tpscan.modules.others.host_info import HostScanner
+from tpscan.modules.others.workspace import CDN_LOOKUP_DIR, ensure_workspace, read_hosts
 
 
 def _provider(scanner: HostScanner):

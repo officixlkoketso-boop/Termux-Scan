@@ -1,7 +1,7 @@
 import ipaddress
 from rich import print
-from bugscanx.utils.prompts import get_input, get_confirm
-from bugscanx.modules.others.workspace import ensure_workspace
+from tpscan.utils.prompts import get_input, get_confirm
+from tpscan.modules.others.workspace import ensure_workspace
 
 
 def read_cidrs_from_file(filepath):

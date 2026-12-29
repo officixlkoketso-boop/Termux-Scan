@@ -7,7 +7,7 @@ from importlib.metadata import version
 from packaging.version import Version, parse as parse_version
 
 from rich.console import Console
-from bugscanx.utils.prompts import get_confirm
+from tpscan.utils.prompts import get_confirm
 
 
 @dataclass
@@ -19,7 +19,7 @@ class VersionInfo:
 
 
 class VersionManager:
-    def __init__(self, package_name="bugscan-x"):
+    def __init__(self, package_name="tp-scan"):
         self.package_name = package_name
         self.console = Console()
 

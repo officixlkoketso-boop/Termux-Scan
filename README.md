@@ -9,13 +9,23 @@ CDN Lookup, Host Info, and Help pages.
 ```sh
 pkg update
 pkg install git python
+termux-setup-storage
 git clone https://github.com/officixlkoketso-boop/Termux-Scan.git
 cd Termux-Scan
 bash termux/run-tpscan.sh
 ```
 
-The launcher installs Python dependencies on the first run. Input files go in
-`TP SetUp/workspace/All Files/`; feature output is kept under `Host Scanner/`
+The launcher installs Python dependencies on the first run and creates this
+shared-storage layout:
+
+```text
+$HOME/storage/shared/TP Scanner Files/
+├── Host Scanner/
+├── CDN Lookup/
+└── All Files/
+```
+
+Input files go in `All Files/`; feature output is kept under `Host Scanner/`
 and `CDN Lookup/`.
 
 This is scanner code only. It does not include V2Ray/Xray binaries or start a

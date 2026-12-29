@@ -1,6 +1,6 @@
 __pycache__/
 *.py[cod]
 .venv/
+TP Scanner Files/
 TP SetUp/workspace/
 termux/out/
-

@@ -7,8 +7,8 @@ from rich import print
 def import_modules():
     def task():
         try:
-            from bugscanx.modules.scanners import host_scanner
-            from bugscanx.modules.scrapers.subfinder import subfinder
+            from tpscan.modules.scanners import host_scanner
+            from tpscan.modules.scrapers.subfinder import subfinder
         except Exception:
             pass
 
