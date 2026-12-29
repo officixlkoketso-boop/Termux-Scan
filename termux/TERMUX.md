@@ -6,16 +6,16 @@ Host Scanner, Port Scanner, CDN Lookup, Host Info, and Help pages.
 From the cloned `Termux-Scan` project root in Termux:
 
 ```sh
-pkg update
-pkg install git python
+pkg update -y
+pkg install -y git python
 termux-setup-storage
-bash termux/run-tpscan.sh
+bash install.sh
 ```
 
 The first run installs the Python dependencies. Later runs reuse them:
 
 ```sh
-bash termux/run-tpscan.sh
+tpscan
 ```
 
 Put authorized host-list files in:

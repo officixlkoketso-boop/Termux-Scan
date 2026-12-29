@@ -7,16 +7,22 @@ CDN Lookup, Host Info, and Help pages.
 ## Install and run
 
 ```sh
-pkg update
-pkg install git python
+pkg update -y
+pkg install -y git python
 termux-setup-storage
 git clone https://github.com/officixlkoketso-boop/Termux-Scan.git
 cd Termux-Scan
-bash termux/run-tpscan.sh
+bash install.sh
 ```
 
-The launcher installs Python dependencies on the first run and creates this
-shared-storage layout:
+The installer creates a global `tpscan` command. After installation, start the
+scanner any time with:
+
+```sh
+tpscan
+```
+
+The installer creates this shared-storage layout:
 
 ```text
 $HOME/storage/shared/TP Scanner Files/
